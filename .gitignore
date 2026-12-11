@@ -1,0 +1,6 @@
+out/
+*.class
+questions.txt
+results.txt
+.idea/
+.vscode/
