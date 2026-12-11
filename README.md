@@ -127,4 +127,3 @@ Student 101,8,10,2026-12-11 14:30:00
 - Data is stored in plain text rather than an encrypted database.
 - Administrator credentials are hard-coded.
 - The quiz has no countdown timer.
-=======
