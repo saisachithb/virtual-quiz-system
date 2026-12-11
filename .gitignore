@@ -1,6 +1,16 @@
+
+# Compiled Java files
 out/
 *.class
-questions.txt
-results.txt
+
+# Local project settings
 .idea/
 .vscode/
+
+# Java crash and replay logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Local quiz data
+questions.txt
+results.txt
